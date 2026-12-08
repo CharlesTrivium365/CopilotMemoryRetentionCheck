@@ -1,0 +1,24 @@
+# Rapports et journaux produits localement
+*.html
+*.csv
+*.log
+*.transcript.txt
+
+# Résultats de tests et d'analyse
+TestResults/
+testResults.xml
+coverage.xml
+
+# Modules restaurés localement
+Modules/
+output/
+
+# Éditeurs
+.vscode/
+.idea/
+*.code-workspace
+
+# Système
+Thumbs.db
+Desktop.ini
+.DS_Store
